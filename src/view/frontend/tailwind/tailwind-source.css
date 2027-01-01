@@ -1,0 +1,36 @@
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+/* the link of the standard logo is next to the other logos, in Hyvä 1.3 within an element of its own */
+.logo.tablet,
+.logo.mobile {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .logo.mobile,
+    .logo.tablet:not(:has(~ .logo.mobile)) {
+        display: block;
+    }
+
+    a:has(~ .logo.tablet),
+    a:has(~ .logo.mobile),
+    div:has(> a > img):has(~ .logo.tablet),
+    div:has(> a > img):has(~ .logo.mobile) {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .logo.tablet {
+        display: block;
+    }
+
+    a:not(.logo):has(~ .logo.tablet),
+    div:has(> a > img):has(~ .logo.tablet) {
+        display: none;
+    }
+}

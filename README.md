@@ -23,6 +23,17 @@ The breakpoints are those of Magento's Blank and Luma themes. The logos of the d
 header as links with the classes `logo tablet` and `logo mobile`; the styles of the module show or hide them with
 `:has()`, so themes with their own header can use the same classes.
 
+## Hyvä
+
+Hyvä themes are supported without another module. The logos change at the same widths as in Luma.
+
+The styles are part of the styles of the theme, which have to be generated again after the installation:
+
+```bash
+bin/magento hyva:config:generate
+cd app/design/frontend/<Vendor>/<theme>/web/tailwind && npm run build
+```
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer

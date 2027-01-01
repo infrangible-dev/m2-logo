@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0
+
+### Added
+
+- Hyvä themes show the logos of the devices.
+
 ## 2.0.0
 
 ### Breaking changes

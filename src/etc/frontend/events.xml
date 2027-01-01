@@ -9,4 +9,7 @@
     <event name="view_block_abstract_to_html_after">
         <observer name="infrangible_logo" instance="Infrangible\Logo\Observer\ViewBlockAbstractToHtmlAfter"/>
     </event>
+    <event name="hyva_config_generate_before">
+        <observer name="infrangible_logo" instance="Infrangible\Logo\Observer\HyvaConfigGenerateBefore"/>
+    </event>
 </config>
